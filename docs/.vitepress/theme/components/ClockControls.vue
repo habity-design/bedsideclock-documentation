@@ -86,7 +86,8 @@ const TEXT = {
         id: 'stop', short: 'Stop', where: 'The small round button on top.',
         actions: [
           { g: 'press', ring: true, label: 'Stop the alarm', detail: 'Press once to stop the alarm from playing.' },
-          { g: 'press', when: 'Anytime', label: 'Nightlight on/off', detail: 'When no alarm is playing, Stop toggles the built-in nightlight.' },
+          { g: 'press', when: 'On the clock face', label: 'Nightlight on/off', detail: 'When no alarm is playing, Stop toggles the built-in nightlight.' },
+          { g: 'press', when: 'In settings', label: 'Go back', detail: 'Press to go back to the previous screen in settings view.' },
           { g: 'double', when: 'Alarm set', label: 'Turn next alarm off/on', detail: 'If your next alarm shows under the time, double-press to disable it. Double-press again to enable it.' },
           { g: 'double', ring: true, when: 'Snoozed', label: 'Cancel snooze', detail: 'Ends the snooze timer and disables the alarm.' }
         ]
@@ -94,7 +95,8 @@ const TEXT = {
       {
         id: 'snooze', short: 'Snooze', whiteIcons: true, where: 'The long bar on top.',
         actions: [
-          { g: 'press', ring: true, label: 'Snooze 5 minutes', detail: 'You can snooze as many times as you need. To cancel the snooze, double-press Stop.' },
+          { g: 'press', ring: true, label: 'Snooze', detail: 'Snoozes for 5 minutes by default. You can set it up to 10 minutes in settings. Snooze as many times as you need. To cancel the snooze, double-press Stop.' },
+          { g: 'press', when: 'In settings', label: 'Select', detail: 'Selects the highlighted item and moves forward, the same as pressing the selector.' },
           { g: 'double', when: 'Anytime', label: 'Play sleep sounds', detail: 'Starts your last used sleep sound. A zZ icon shows in the upper right corner. Turn the selector to adjust the volume.' },
           { g: 'press', when: 'Sounds playing', label: 'Pause sounds', detail: 'Pauses sleep sounds or wind down sounds.' }
         ]
@@ -104,6 +106,8 @@ const TEXT = {
         actions: [
           { g: 'press', when: 'Anytime', label: 'Open settings', detail: 'Press once to enter the settings menu. In a menu, press to select the highlighted item.' },
           { g: 'turn', when: 'In settings', label: 'Move through the menu', detail: 'Turn to move between items.' },
+          { g: 'turn', when: 'Nightlight on', label: 'Nightlight brightness', detail: 'Turn to make the nightlight brighter or dimmer.' },
+          { g: 'turn', when: 'Sounds playing', label: 'Sound volume', detail: 'Turn to adjust the volume of sleep sounds or wind down sounds.' },
           { g: 'hold', when: 'In a menu', label: 'Return to home', detail: 'Press and hold to jump straight back to the clock from any submenu.' }
         ]
       }
@@ -120,7 +124,8 @@ const TEXT = {
         id: 'stop', short: 'Stopp', where: 'Die kleine runde Taste oben.',
         actions: [
           { g: 'press', ring: true, label: 'Alarm beenden', detail: 'Einmal drücken, um den Alarm zu beenden.' },
-          { g: 'press', when: 'Jederzeit', label: 'Nachtlicht ein/aus', detail: 'Wenn kein Alarm klingelt, schaltet die Stopp-Taste das integrierte Nachtlicht ein und aus.' },
+          { g: 'press', when: 'Auf dem Zifferblatt', label: 'Nachtlicht ein/aus', detail: 'Wenn kein Alarm klingelt, schaltet die Stopp-Taste das integrierte Nachtlicht ein und aus.' },
+          { g: 'press', when: 'In den Einstellungen', label: 'Zurück', detail: 'Drücken, um in den Einstellungen zum vorherigen Bildschirm zurückzukehren.' },
           { g: 'double', when: 'Alarm eingestellt', label: 'Nächsten Alarm aus-/einschalten', detail: 'Wenn dein nächster Alarm unter der Uhrzeit angezeigt wird, doppelt drücken, um ihn auszuschalten. Erneut doppelt drücken, um ihn wieder einzuschalten.' },
           { g: 'double', ring: true, when: 'Im Snooze', label: 'Snooze abbrechen', detail: 'Beendet den Snooze-Timer und schaltet den Alarm aus.' }
         ]
@@ -128,7 +133,8 @@ const TEXT = {
       {
         id: 'snooze', short: 'Snooze', whiteIcons: true, where: 'Die lange Leiste oben.',
         actions: [
-          { g: 'press', ring: true, label: '5 Minuten Snooze', detail: 'Du kannst den Alarm beliebig oft aufschieben. Um den Snooze abzubrechen, doppelt auf Stopp drücken.' },
+          { g: 'press', ring: true, label: 'Snooze', detail: 'Standardmäßig 5 Minuten. In den Einstellungen kannst du bis zu 10 Minuten einstellen. Du kannst den Alarm beliebig oft aufschieben. Um den Snooze abzubrechen, doppelt auf Stopp drücken.' },
+          { g: 'press', when: 'In den Einstellungen', label: 'Auswählen', detail: 'Wählt den markierten Eintrag aus und geht weiter – genau wie ein Druck auf das Auswahlrad.' },
           { g: 'double', when: 'Jederzeit', label: 'Schlafgeräusche abspielen', detail: 'Startet das zuletzt verwendete Schlafgeräusch. Oben rechts erscheint ein zZ-Symbol. Dreh das Auswahlrad, um die Lautstärke anzupassen.' },
           { g: 'press', when: 'Während Geräusche laufen', label: 'Geräusche pausieren', detail: 'Pausiert Schlafgeräusche oder die Geräusche der Schlafenszeit-Erinnerung.' }
         ]
@@ -138,6 +144,8 @@ const TEXT = {
         actions: [
           { g: 'press', when: 'Jederzeit', label: 'Einstellungen öffnen', detail: 'Einmal drücken, um das Einstellungsmenü zu öffnen. In einem Menü drücken, um den markierten Eintrag auszuwählen.' },
           { g: 'turn', when: 'In den Einstellungen', label: 'Durch das Menü navigieren', detail: 'Drehen, um zwischen den Einträgen zu wechseln.' },
+          { g: 'turn', when: 'Nachtlicht an', label: 'Nachtlicht-Helligkeit', detail: 'Drehen, um das Nachtlicht heller oder dunkler zu machen.' },
+          { g: 'turn', when: 'Während Geräusche laufen', label: 'Lautstärke', detail: 'Drehen, um die Lautstärke der Schlafgeräusche oder der Geräusche der Schlafenszeit-Erinnerung anzupassen.' },
           { g: 'hold', when: 'In einem Menü', label: 'Zurück zur Uhr', detail: 'Gedrückt halten, um aus jedem Untermenü direkt zur Uhrzeitanzeige zurückzukehren.' }
         ]
       }
