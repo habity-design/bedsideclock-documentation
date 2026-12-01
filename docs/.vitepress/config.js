@@ -34,7 +34,8 @@ export default {
           {
             text: 'Alarm',
             items: [
-              { text: 'Alarm einstellen', link: '/de/Alarm/How_to_set_my_alarm' }
+              { text: 'Alarm einstellen', link: '/de/Alarm/How_to_set_my_alarm' },
+              { text: 'Benutzerdefinierte Alarme', link: '/de/Alarm/Custom_alarms' }
             ]
           },
           {
@@ -174,7 +175,8 @@ export default {
       {
         text: 'Alarm',
         items: [
-          { text: 'How to Set My Alarm', link: '/Alarm/How_to_set_my_alarm' }
+          { text: 'How to Set My Alarm', link: '/Alarm/How_to_set_my_alarm' },
+          { text: 'Custom Alarms', link: '/Alarm/Custom_alarms' }
         ]
       },
       {
