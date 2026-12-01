@@ -77,7 +77,7 @@ Double press the stop button to see your coming alarms. Turn the selector wheel 
 
 <div class="hb-screens">
   <figure><img src="/screens/custom-alarms/coming-alarms-three.png" alt="Coming alarms: 06:30 and 08:15 on, 07:00 off"><figcaption>07:00 is turned off.</figcaption></figure>
-  <figure><img src="/screens/custom-alarms/coming-alarms-four.png" alt="Coming alarms with four alarms in a grid"><figcaption>Four coming alarms.</figcaption></figure>
+  <figure><img src="/screens/custom-alarms/coming-alarms-four.png" alt="Coming alarms in a grid: 06:30, 08:15 and 09:45 on, 07:00 off"><figcaption>Four alarms: three on, 07:00 off.</figcaption></figure>
 </div>
 
 ## Good to know

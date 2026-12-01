@@ -36,7 +36,22 @@ Wenn das Update abgeschlossen ist, startet die Uhr neu und fordert dich auf, die
 ## Änderungsprotokoll
 
 
-<ChangelogEntry version="1.2.5" latest>
+<ChangelogEntry version="1.2.6" latest>
+
+Du kannst jetzt bis zu vier Alarme einstellen, zum Beispiel einen für dich und einen für deine:n Partner:in.
+
+- Neue Einrichtung für [benutzerdefinierte Alarme](/de/Alarm/Custom_alarms).
+- Die Alarmlautstärke steigt jetzt sanft an.
+- Wähle deine eigene Snooze-Zeit zwischen 5 und 10 Minuten.
+- Menüs reagieren schneller.
+- In den Einstellungen kommst du mit Stopp zurück zum vorherigen Bildschirm. Mit Snooze oder dem Auswahlrad wählst du aus und gehst weiter.
+- Dreh am Auswahlrad, um die Helligkeit des Nachtlichts einzustellen – ganz ohne Menü.
+- Längere Akkulaufzeit.
+- Fehlerbehebungen.
+
+</ChangelogEntry>
+
+<ChangelogEntry version="1.2.5">
 
 Lust auf einen neuen Weckton oder ein neues Schlafgeräusch? Im neuen Tab „Sounds“ auf der Web-Steuerungsseite kannst du neue Töne direkt auf deine Uhr laden 🔊🌧️
 

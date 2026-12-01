@@ -36,7 +36,22 @@ When it's done updating, it will reboot and prompt you to unlock the [travel loc
 ## Changelog
 
 
-<ChangelogEntry version="1.2.5" latest>
+<ChangelogEntry version="1.2.6" latest>
+
+You can now set up to four alarms, for example, one for you and one for your partner.
+
+- New [custom alarm setup](/Alarm/Custom_alarms).
+- Alarm volume now fades in gently.
+- Pick your own snooze time, between 5 and 10 minutes.
+- Menus respond faster.
+- In settings, press Stop to go back to the previous screen. Press Snooze or the selector to select and move forward.
+- Turn the selector wheel to adjust the nightlight brightness. No menus needed.
+- Better battery life.
+- Bug fixes.
+
+</ChangelogEntry>
+
+<ChangelogEntry version="1.2.5">
 
 Need a new alarm tone or sleep sound? Visit the new 'Sounds' tab on the web control page to download fresh audio directly to your clock 🔊🌧️
 

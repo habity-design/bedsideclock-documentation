@@ -77,7 +77,7 @@ Drück zweimal auf die Stopp-Taste, um deine nächsten Alarme zu sehen. Dreh das
 
 <div class="hb-screens">
   <figure><img src="/screens/custom-alarms/coming-alarms-three.png" alt="Nächste Alarme: 06:30 und 08:15 eingeschaltet, 07:00 ausgeschaltet"><figcaption>07:00 ist ausgeschaltet.</figcaption></figure>
-  <figure><img src="/screens/custom-alarms/coming-alarms-four.png" alt="Vier nächste Alarme in einem Raster"><figcaption>Vier nächste Alarme.</figcaption></figure>
+  <figure><img src="/screens/custom-alarms/coming-alarms-four.png" alt="Nächste Alarme in einem Raster: 06:30, 08:15 und 09:45 eingeschaltet, 07:00 ausgeschaltet"><figcaption>Vier Alarme: drei eingeschaltet, 07:00 ausgeschaltet.</figcaption></figure>
 </div>
 
 ## Gut zu wissen
