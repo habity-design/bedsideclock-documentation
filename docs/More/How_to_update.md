@@ -41,11 +41,11 @@ When it's done updating, it will reboot and prompt you to unlock the [travel loc
 You can now set up to four alarms, for example, one for you and one for your partner.
 
 - New [custom alarm setup](/Alarm/Custom_alarms).
-- Alarm volume now fades in gently.
-- Pick your own snooze time, between 5 and 10 minutes.
-- Menus respond faster.
-- In settings, press Stop to go back to the previous screen. Press Snooze or the selector to select and move forward.
-- Turn the selector wheel to adjust the nightlight brightness. No menus needed.
+- Gentle fade-in for alarm volume.
+- Adjustable snooze time, from 5 to 10 minutes.
+- Faster menus.
+- Simpler navigation in settings: Stop goes back, Snooze or the selector moves forward.
+- Nightlight brightness control right on the selector wheel, no menu needed.
 - Better battery life.
 - Bug fixes.
 

@@ -41,11 +41,11 @@ Wenn das Update abgeschlossen ist, startet die Uhr neu und fordert dich auf, die
 Du kannst jetzt bis zu vier Alarme einstellen, zum Beispiel einen für dich und einen für deine:n Partner:in.
 
 - Neue Einrichtung für [benutzerdefinierte Alarme](/de/Alarm/Custom_alarms).
-- Die Alarmlautstärke steigt jetzt sanft an.
-- Wähle deine eigene Snooze-Zeit zwischen 5 und 10 Minuten.
-- Menüs reagieren schneller.
-- In den Einstellungen kommst du mit Stopp zurück zum vorherigen Bildschirm. Mit Snooze oder dem Auswahlrad wählst du aus und gehst weiter.
-- Dreh am Auswahlrad, um die Helligkeit des Nachtlichts einzustellen – ganz ohne Menü.
+- Sanft ansteigende Alarmlautstärke.
+- Einstellbare Snooze-Zeit von 5 bis 10 Minuten.
+- Schnellere Menüs.
+- Einfachere Navigation in den Einstellungen: Stopp geht zurück, Snooze oder das Auswahlrad geht weiter.
+- Steuerung der Nachtlicht-Helligkeit direkt über das Auswahlrad, ganz ohne Menü.
 - Längere Akkulaufzeit.
 - Fehlerbehebungen.
 
