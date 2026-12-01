@@ -364,3 +364,20 @@ h1, h2, h3, h4, h5, h6,
   line-height: 1.5;
   color: var(--vp-c-text-2);
 }
+
+/* Product photo with caption, e.g. the back of the clock on the Troubleshooting page.
+   <figure class="hb-photo"><img src="/screens/…jpg" alt="…"><figcaption>…</figcaption></figure> */
+.vp-doc .hb-photo {
+  margin: 16px 0 24px;
+  max-width: 456px;
+}
+.vp-doc .hb-photo img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+.vp-doc .hb-photo figcaption {
+  margin-top: 8px;
+  font-size: 14px;
+  color: var(--vp-c-text-2);
+}

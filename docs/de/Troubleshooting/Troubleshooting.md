@@ -2,11 +2,25 @@
 
 Mit den Anleitungen unten kannst du Probleme mit deiner Uhr beheben.
 
+<IssueItem title="Neustart">
+
+Ein Neustart behebt die meisten Probleme. Dabei werden keine Einstellungen gelöscht.
+
+1. Such das kleine Loch neben dem USB-C-Anschluss auf der Rückseite der Uhr.
+2. Steck vorsichtig eine aufgebogene Büroklammer oder ein SIM-Werkzeug in das Loch und drück einmal.
+3. Die Uhr startet neu und zeigt nach ein paar Sekunden wieder die Uhrzeit an.
+
+<figure class="hb-photo"><img src="/screens/troubleshooting/reboot-back.jpg" alt="Rückseite der Uhr mit dem Lautsprechergitter, dem USB-C-Anschluss unten und dem kleinen Neustart-Loch direkt links daneben" width="456" height="279"><figcaption>Das Neustart-Loch ist das kleine Loch direkt links neben dem USB-C-Anschluss.</figcaption></figure>
+
+</IssueItem>
+
 <IssueItem title="Kein Ton">
 
 Deine Uhr hat möglicherweise nicht genug Strom, um Töne abzuspielen. Schließ sie an eine USB-Stromquelle an und prüfe, ob die Uhr das erkennt (das Akkusymbol oben links verschwindet, sobald die Uhr auf Netzbetrieb umschaltet).
 
 Versuch es erneut, nachdem die Uhr eine Weile geladen hat.
+
+Immer noch kein Ton? Versuch einen [Neustart der Uhr](#neustart).
 
 > [!NOTE] HINWEIS
 > Gar keine Töne? [Hier erfährst du, wie du einen vollständigen Reset durchführst](/de/Troubleshooting/Complete_reset), um die Töne wiederherzustellen.

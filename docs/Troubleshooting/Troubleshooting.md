@@ -2,11 +2,25 @@
 
 Follow the guides below to troubleshoot an issue with your clock.
 
+<IssueItem title="How to reboot">
+
+Rebooting fixes most issues. It doesn't delete any of your settings.
+
+1. Find the small pinhole next to the USB-C port on the back of the clock.
+2. Gently push a straightened paperclip or SIM tool into the hole and press once.
+3. The clock restarts and shows the time again after a few seconds.
+
+<figure class="hb-photo"><img src="/screens/troubleshooting/reboot-back.jpg" alt="Back of the clock with the speaker grille, the USB-C port at the bottom and the small reboot pinhole just left of it" width="456" height="279"><figcaption>The reboot pinhole is the small hole just left of the USB-C port.</figcaption></figure>
+
+</IssueItem>
+
 <IssueItem title="No sound">
 
 Your clock might not have enough power to play audio. Please connect to a USB power source, and make sure the clock is registering it (the battery icon in upper left corner will disappear when the device switches to mains power).
 
 Try again after the clock has been charging for some time.
+
+Still no sound? Try to [reboot the clock](#how-to-reboot).
 
 > [!NOTE]
 > No sounds at all? [See here how to do a complete reset](/Troubleshooting/Complete_reset) to bring back the sounds.
