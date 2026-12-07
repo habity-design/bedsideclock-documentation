@@ -36,7 +36,14 @@ When it's done updating, it will reboot and prompt you to unlock the [travel loc
 ## Changelog
 
 
-<ChangelogEntry version="1.2.6" latest>
+<ChangelogEntry version="1.2.7" latest>
+
+- Fixed a faint hiss from the nightlight on some clocks.
+- Less nightlight flicker for light-sensitive eyes.
+
+</ChangelogEntry>
+
+<ChangelogEntry version="1.2.6">
 
 You can now set up to four alarms, for example, one for you and one for your partner.
 

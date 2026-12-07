@@ -36,7 +36,14 @@ Wenn das Update abgeschlossen ist, startet die Uhr neu und fordert dich auf, die
 ## Änderungsprotokoll
 
 
-<ChangelogEntry version="1.2.6" latest>
+<ChangelogEntry version="1.2.7" latest>
+
+- Leises Rauschen des Nachtlichts bei einigen Uhren behoben.
+- Weniger Flimmern des Nachtlichts für lichtempfindliche Augen.
+
+</ChangelogEntry>
+
+<ChangelogEntry version="1.2.6">
 
 Du kannst jetzt bis zu vier Alarme einstellen, zum Beispiel einen für dich und einen für deine:n Partner:in.
 
